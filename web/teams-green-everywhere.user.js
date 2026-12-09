@@ -1,13 +1,14 @@
 // ==UserScript==
 // @name         Teams Greens Everywhere
 // @namespace    https://github.com/AIPEACBS/teams-greens-everywhere
-// @version      2.2.1
+// @version      2.2.2
 // @description  Schedule Teams web presence with weekday windows and start/end variation.
 // @author       AIPEACBS
 // @homepageURL   https://github.com/AIPEACBS/teams-greens-everywhere
 // @license       Unlicense
 // @match        https://teams.microsoft.com/*
 // @match        https://*.teams.microsoft.com/*
+// @match        https://teams.cloud.microsoft/*
 // @run-at       document-idle
 // @noframes
 // @grant        GM_getValue

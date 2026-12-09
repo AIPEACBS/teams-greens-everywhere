@@ -1,7 +1,7 @@
 # Teams Greens Everywhere
 
 Teams Greens Everywhere provides scheduled Teams-presence support for Windows
-native Teams and Teams on the web in Chrome or Firefox on Linux and Windows.
+native Teams and Teams on the web in Chrome, Edge, or Firefox on Linux and Windows.
 
 ## Schedule
 
@@ -37,7 +37,7 @@ Windows sign-in. No administrator access is required.
 
 ## Teams on the web
 
-1. [Install Tampermonkey](https://www.tampermonkey.net/) in Chrome or Firefox.
+1. [Install Tampermonkey](https://www.tampermonkey.net/) in Chrome, Edge, or Firefox.
 2. [Install the userscript](https://raw.githubusercontent.com/AIPEACBS/teams-greens-everywhere/main/dist/teams-greens-everywhere.user.js)
 3. Keep a signed-in Teams tab open. It may remain unfocused in the background.
 
